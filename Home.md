@@ -12,3 +12,16 @@ The main branch is using the latest stable version of Spring Cloud Azure. If you
 
 
 (3) <https://spring.io/projects/spring-cloud-azure>
+
+(4) <https://github.com/orgs/spring-cloud/repositories?page=2>
+
+(5) <https://start.spring.io>
+
+(6) <https://spring.io/cloud>
+
+Spring Cloud architecture highlights
+![image](https://github.com/AaronZhangL/az-SpringCloudAzure/assets/3395362/3941588e-fc81-4bb5-b3b9-54276aeffbd9)
+
+(7) Vs Code for Spring
+
+<https://spring.io/guides/gs/guides-with-vscode/>
